@@ -32,7 +32,7 @@ I'm particularly interested in secure infrastructure architecture, network autom
 
 | Project | Overview |
 | --- | --- |
-| **[Ubuntu Homelab Infrastructure](https://ddrakopoulos.gr/#/Projects)** | A self-hosted Linux infrastructure lab focused on containerized services, segmented networking, dual-stack connectivity, DNS, secure ingress, monitoring and lifecycle management. |
+| **[Ubuntu Homelab Infrastructure](https://ddrakopoulos.gr/server/index.html)** | A self-hosted Linux infrastructure lab focused on containerized services, segmented networking, dual-stack connectivity, DNS, secure ingress, monitoring and lifecycle management. |
 | **[Enterprise Network Design](https://ddrakopoulos.gr/#/Projects)** | A multi-floor corporate network design in Cisco Packet Tracer, exploring scalable topology and centralized DHCP. |
 | **[CCNA Study Dashboard](https://github.com/dimdrk/StudyDashboard)** | A React and Vite application for organizing preparation around the CCNA 200-301 v1.1 exam domains. |
 | **[AutoTrackPro3](https://github.com/dimdrk/AutoTrackPro3)** | A Java/Spring Boot application for vehicle and service-record management, with JWT authentication, role-based access, JPA, MySQL and H2 for testing. |
